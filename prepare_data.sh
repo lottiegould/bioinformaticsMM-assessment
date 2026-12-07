@@ -13,4 +13,3 @@ do
 		sed "s/^>/$(basename "$outlet")_/" "$file" > "working_directory//$(basename "$outlet")_$(basename "$file")"
 	done
 done
-##
