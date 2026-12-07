@@ -5,3 +5,5 @@
 for file in *.fasta; do
      sed -i "1s/^/>/" "$file"
 done
+
+# testing
